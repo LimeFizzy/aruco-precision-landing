@@ -1,0 +1,6 @@
+venv/
+__pycache__/
+output/
+/*.csv
+/*.png
+wind_state.json
