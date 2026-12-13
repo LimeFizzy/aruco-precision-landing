@@ -1,0 +1,7 @@
+experiment,wind,gps_sigma_m,method,trials,mean_error_m,median_error_m,std_error_m,p95_error_m,max_error_m,success_within_0.5m_pct,mean_time_s,fallbacks,wilcoxon_p
+exp1_gps_error,none,1.5,PX4 Land (GPS),20,1.551,1.798,0.936,2.53,4.029,15.0,12.985,0,1.907e-06
+exp1_gps_error,none,1.5,ArUco + P (true alt.),20,0.025,0.026,0.009,0.035,0.037,100.0,19.148,0,
+exp2_wind,5 m/s from W,0.0,PX4 Land (GPS),20,0.093,0.096,0.034,0.152,0.155,100.0,12.93,0,0.0001888
+exp2_wind,5 m/s from W,0.0,ArUco + P (true alt.),20,0.055,0.054,0.019,0.086,0.09,100.0,18.104,0,
+exp3_combined,5 m/s from W,1.5,PX4 Land (GPS),20,1.536,1.844,0.91,2.428,3.963,15.0,12.974,0,1.907e-06
+exp3_combined,5 m/s from W,1.5,ArUco + P (true alt.),20,0.066,0.064,0.016,0.088,0.088,100.0,19.0,0,
