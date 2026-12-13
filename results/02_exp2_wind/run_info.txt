@@ -1,0 +1,51 @@
+GPS baseline: results_baseline_wind.csv (original run, PX4 Land; not affected by the altitude issue)
+ArUco: results_aruco_gt_exp2.csv (rerun with --alt-source gt)
+
+--- baseline run_info
+experiment: exp2_wind
+started: 2026-10-20 22:11:03
+trials per method: 20, GPS error sigma: 0 m, seed: 42, Kp: 0.4, marker: 0.0 0.0
+wind (see wind.py; native = Gazebo WindEffects + motor-model rotor drag, force = ApplyLinkWrench):
+{
+ "mode": "native",
+ "from_deg": 270.0,
+ "world": "aruco",
+ "set_at": "2026-10-20 22:11:02",
+ "speed_m_s": 5.0,
+ "wind_east_m_s": 5.0,
+ "wind_north_m_s": 0.0
+}PX4: v1.18.0-beta1-994-gfe24ec2280
+
+resumed: 2026-10-20 22:27:26
+trials per method: 20, GPS error sigma: 0 m, seed: 42, Kp: 0.4, marker: 0.0 0.0
+wind (see wind.py; native = Gazebo WindEffects + motor-model rotor drag, force = ApplyLinkWrench):
+{
+ "mode": "native",
+ "from_deg": 270.0,
+ "world": "aruco",
+ "set_at": "2026-10-20 22:27:25",
+ "speed_m_s": 5.0,
+ "wind_east_m_s": 5.0,
+ "wind_north_m_s": 0.0
+}
+PX4: v1.18.0-beta1-994-gfe24ec2280
+
+resumed: 2026-10-20 22:41:49
+trials per method: 20, GPS error sigma: 0 m, seed: 42, Kp: 0.4, marker: 0.0 0.0
+wind (see wind.py; native = Gazebo WindEffects + motor-model rotor drag, force = ApplyLinkWrench):
+{
+ "mode": "native",
+ "from_deg": 270.0,
+ "world": "aruco",
+ "set_at": "2026-10-20 22:41:48",
+ "speed_m_s": 5.0,
+ "wind_east_m_s": 5.0,
+ "wind_north_m_s": 0.0
+}
+PX4: v1.18.0-beta1-994-gfe24ec2280
+finished: 2026-10-20 22:55:17
+
+--- ArUco rerun run_info
+rerun of the ArUco half of exp2_wind with --alt-source gt (2026-10-24 15:56:08)
+wind: 5 m/s from 270 deg (native Gazebo wind; 0 = none), sigma: 0 m, seed: 42, Kp: 0.4
+baseline reused: /mnt/c/Users/Lime/Desktop/landing_results/exp2_wind/results_baseline_wind.csv
