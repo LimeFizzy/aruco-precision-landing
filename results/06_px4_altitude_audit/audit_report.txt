@@ -1,0 +1,72 @@
+
+== Exp1 baseline: 20 trials, 20 logs (10_36_05.ulg..10_47_03.ulg), corr(trial time, log descent) = 0.45
+   affected trials (|offset| > 0.3 m): 0 -> []
+   max |hover offset| 0.04 m, max |low offset| 0.04 m
+
+== Exp1 ArUco: 20 trials, 20 logs (10_48_20.ulg..11_01_19.ulg), corr(trial time, log descent) = 0.48
+   affected trials (|offset| > 0.3 m): 0 -> []
+   max |hover offset| 0.08 m, max |low offset| 0.17 m
+
+== Exp2 baseline: 20 trials, 20 logs (19_10_35.ulg..19_21_51.ulg), corr(trial time, log descent) = 0.22
+   affected trials (|offset| > 0.3 m): 0 -> []
+   max |hover offset| 0.12 m, max |low offset| 0.12 m
+
+== Exp2 ArUco: 20 trials, 20 logs (19_41_10.ulg..19_54_12.ulg), corr(trial time, log descent) = 0.67
+   affected trials (|offset| > 0.3 m): 0 -> []
+   max |hover offset| 0.05 m, max |low offset| 0.05 m
+
+== Exp3 baseline: 20 trials, 20 logs (10_17_36.ulg..10_29_16.ulg), corr(trial time, log descent) = 0.58
+   affected trials (|offset| > 0.3 m): 2 -> [13, 14]
+ trial          log  hover_off  low_off  error_m  dx_east_m  dy_north_m  time_s
+    13 10_25_16.ulg       0.01     1.01    1.358     -0.254       1.334   12.85
+    14 10_25_50.ulg      -1.00     0.01    0.725      0.453       0.566   13.26
+   error: affected mean 1.042 m vs unaffected 1.591 m (all 1.536); Mann-Whitney p = 0.442
+   affected: landing minus GPS error east +0.094, north +0.013
+   unaffected: landing minus GPS error east +0.079, north +0.002
+   max |hover offset| 1.00 m, max |low offset| 1.01 m
+
+== Exp3 ArUco: 20 trials, 20 logs (10_29_59.ulg..10_42_49.ulg), corr(trial time, log descent) = 0.47
+   affected trials (|offset| > 0.3 m): 6 -> [11, 12, 13, 14, 15, 16]
+ trial          log  hover_off  low_off  error_m  dx_east_m  dy_north_m  time_s
+    11 10_36_42.ulg      -1.00    -1.00    0.238     -0.235       0.038   19.39
+    12 10_37_23.ulg      -1.02    -1.02    0.108     -0.104      -0.030   19.20
+    13 10_38_03.ulg      -1.03    -0.03    0.074     -0.073       0.012   18.99
+    14 10_38_43.ulg      -1.01    -1.01    0.177     -0.177      -0.011   18.74
+    15 10_39_24.ulg      -1.02    -1.02    0.168     -0.166       0.024   18.74
+    16 10_40_04.ulg      -1.02     0.00    0.101     -0.097       0.028   18.60
+   error: affected mean 0.144 m vs unaffected 0.065 m (all 0.089); Mann-Whitney p = 0.0026
+   affected: landing minus GPS error east +0.754, north -0.695
+   unaffected: landing minus GPS error east +0.112, north +0.191
+   max |hover offset| 1.03 m, max |low offset| 1.02 m
+
+other flights with a ~1 m offset (not in Exp 1-3 trial sets):
+       day         file  dur_s  max_height_m  rel_alt_at_start_m  hover_offset_m  low_offset_m  descent_s
+2026-10-10 08_56_02.ulg  153.2          2.52               -0.00             NaN         -1.94        0.4
+2026-10-10 10_03_24.ulg  107.8          8.03               -0.01           -1.00          0.01       10.3
+2026-10-10 10_05_19.ulg   44.4          7.92                0.00            0.00          1.01       23.5
+2026-10-10 10_06_06.ulg   50.3          7.96               -0.01            0.01          1.01       16.9
+2026-10-10 10_06_59.ulg  143.9          8.00               -0.00            0.01          1.04       18.9
+2026-10-10 10_33_48.ulg  110.3          8.03                0.00           -1.01           NaN        NaN
+2026-10-20 20_28_32.ulg   84.0          8.04               -0.01           -1.01           NaN        NaN
+2026-10-24 10_25_16.ulg   30.9          7.96               -0.01            0.01          1.01        9.8
+2026-10-24 10_25_50.ulg   31.3          7.96               -0.01           -1.00          0.01       10.5
+2026-10-24 10_36_42.ulg   38.1          7.99                0.00           -1.00         -1.00       14.7
+2026-10-24 10_37_23.ulg   36.7          7.92                0.01           -1.02         -1.02       14.3
+2026-10-24 10_38_03.ulg   37.6          7.99               -0.00           -1.03         -0.03       14.8
+2026-10-24 10_38_43.ulg   36.8          8.04               -0.01           -1.01         -1.01       14.3
+2026-10-24 10_39_24.ulg   37.2          8.00                0.01           -1.02         -1.02       14.4
+2026-10-24 10_40_04.ulg   37.6          7.99                0.00           -1.02          0.00       14.6
+2026-10-24 11_50_35.ulg   95.1          8.73               -0.99            0.00          0.00       15.9
+2026-10-24 11_52_14.ulg   94.5          8.11               -0.01           -0.98         -0.98       14.8
+2026-10-24 12_04_05.ulg   97.1          8.48               -0.01           -1.05         -1.05       15.6
+
+all flights with height > 5 m: 241, with |hover offset| > 0.3 m: 12
+Exp1 ArUco (no wind, GPS err)      n=20  mean 0.032  std 0.012  median 0.033  max 0.052  east +0.006  upwind 40%  time 19.10
+Exp2 ArUco (wind)                  n=20  mean 0.060  std 0.023  median 0.064  max 0.106  east -0.058  upwind 95%  time 18.46
+Exp3 ArUco all 20 (wind + GPS err) n=20  mean 0.089  std 0.052  median 0.078  max 0.238  east -0.085  upwind 100%  time 19.08
+Exp3 ArUco clean (excl. 11-16)     n=14  mean 0.065  std 0.024  median 0.062  max 0.099  east -0.060  upwind 100%  time 19.14
+Exp3 ArUco affected 11-16          n= 6  mean 0.144  std 0.061  median 0.138  max 0.238  east -0.142  upwind 100%  time 18.94
+
+Exp3 clean vs Exp2: Mann-Whitney p = 0.687
+Exp3 all   vs Exp2: Mann-Whitney p = 0.068
+Exp3 baseline vs ArUco on the clean 14 trials: Wilcoxon p = 0.000122
