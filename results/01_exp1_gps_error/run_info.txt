@@ -1,0 +1,7 @@
+GPS baseline: results_baseline.csv (original run, PX4 Land; not affected by the altitude issue)
+ArUco: results_aruco_gt_exp1.csv (rerun with --alt-source gt)
+
+--- ArUco rerun run_info
+rerun of the ArUco half of exp1_gps_error with --alt-source gt (2026-10-24 15:43:05)
+wind: 0 m/s from 270 deg (native Gazebo wind; 0 = none), sigma: 1.5 m, seed: 42, Kp: 0.4
+baseline reused: /mnt/c/Users/Lime/Desktop/landing_results/exp1_gps_error/results_baseline.csv
