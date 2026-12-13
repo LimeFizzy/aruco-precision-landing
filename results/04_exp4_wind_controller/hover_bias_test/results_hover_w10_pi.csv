@@ -1,0 +1,4 @@
+method,trial,sigma_m,gps_err_n_m,gps_err_e_m,dx_east_m,dy_north_m,error_m,time_s,fallback,telem_restarts,controller,kp,ki,roll_mean_deg,pitch_mean_deg,alt_fallback,hover_s,hover_dx_east_m,hover_dy_north_m,hover_roll_deg,hover_alt_m,hover_meas_right_m
+aruco,1,0.0,0.0,0.0,0.007,-0.022,0.023,77.49,0,0,pi,0.4,0.1,-6.91,-0.16,0,60.0,-1.011,0.009,-6.91,8.29,0.003
+aruco,2,0.0,0.0,0.0,0.024,-0.009,0.026,76.03,0,0,pi,0.4,0.1,-6.9,-0.17,0,60.0,-0.926,0.007,-6.89,7.64,0.006
+aruco,3,0.0,0.0,0.0,-0.092,-0.015,0.093,78.48,0,0,pi,0.4,0.1,-6.88,-0.17,1,60.0,-1.001,0.004,-6.87,7.25,0.002

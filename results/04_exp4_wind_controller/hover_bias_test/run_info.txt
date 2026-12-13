@@ -1,0 +1,7 @@
+
+== run started 2026-10-24 14:40:18
+winds: 5 10 m/s from 270 deg (native Gazebo wind), controllers: p pi p_tc, baseline: 0, hover: 60 s
+trials per cell: 3, GPS error sigma: 0 m, seed: 42, Kp: 0.4, Ki: 0.1, marker: 0.0 0.0
+PX4: v1.18.0-beta1-994-gfe24ec2280
+trials.py md5: db1564a45d55cd25f6db82c5fb3e81c3
+finished: 2026-10-24 15:10:55

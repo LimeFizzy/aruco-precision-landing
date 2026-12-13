@@ -1,0 +1,151 @@
+== wind 5 m/s  14:40:19
+native wind set: 5.0 m/s from 270 deg (east +5.00 m/s, north +0.00 m/s)
+== wind 5 m/s, p (3 trials)  14:40:24
+/home/lime/landing/trials.py:21: FutureWarning: The 'mavsdk' package has been renamed to 'mavsdk-grpc'. This is the last release of the gRPC wrapper under the 'mavsdk' name: that name now refers to the native MAVSDK binding, which has a different API.
+  To carry on with this API, install 'mavsdk-grpc' and use 'import mavsdk_grpc as mavsdk'. The code is identical, development continues there (including releases for MAVSDK v4), and it installs under a separate import name so it cannot collide with the native binding.
+  To freeze instead, pin 'mavsdk<4' (no further updates).
+  To migrate, see https://mavsdk.mavlink.io/main/en/python/migration.html
+  from mavsdk import System
+Waiting for PX4...
+Waiting for vision_bridge.py...
+
+Trial 1/3: injected GPS error N=+0.00 m, E=+0.00 m
+  hover 60 s: true offset east -0.482 m, north -0.01 m, controller's measured offset right -0.005 m, roll -3.49 deg
+  landed 0.08 m from the marker in 78.0 s
+
+Trial 2/3: injected GPS error N=+0.00 m, E=+0.00 m
+  hover 60 s: true offset east -0.48 m, north -0.003 m, controller's measured offset right -0.006 m, roll -3.49 deg
+  landed 0.10 m from the marker in 77.1 s
+
+Trial 3/3: injected GPS error N=+0.00 m, E=+0.00 m
+  hover 60 s: true offset east -0.507 m, north 0.012 m, controller's measured offset right 0.005 m, roll -3.49 deg
+  landed 0.11 m from the marker in 77.7 s
+
+Done. Results saved to results_hover_w5_p.csv
+== wind 5 m/s, pi (3 trials)  14:45:26
+/home/lime/landing/trials.py:21: FutureWarning: The 'mavsdk' package has been renamed to 'mavsdk-grpc'. This is the last release of the gRPC wrapper under the 'mavsdk' name: that name now refers to the native MAVSDK binding, which has a different API.
+  To carry on with this API, install 'mavsdk-grpc' and use 'import mavsdk_grpc as mavsdk'. The code is identical, development continues there (including releases for MAVSDK v4), and it installs under a separate import name so it cannot collide with the native binding.
+  To freeze instead, pin 'mavsdk<4' (no further updates).
+  To migrate, see https://mavsdk.mavlink.io/main/en/python/migration.html
+  from mavsdk import System
+Waiting for PX4...
+Waiting for vision_bridge.py...
+
+Trial 1/3: injected GPS error N=+0.00 m, E=+0.00 m
+  hover 60 s: true offset east -0.477 m, north 0.011 m, controller's measured offset right -0.001 m, roll -3.5 deg
+  landed 0.01 m from the marker in 77.7 s
+
+Trial 2/3: injected GPS error N=+0.00 m, E=+0.00 m
+  hover 60 s: true offset east -0.499 m, north 0.01 m, controller's measured offset right -0.004 m, roll -3.51 deg
+  landed 0.01 m from the marker in 77.3 s
+
+Trial 3/3: injected GPS error N=+0.00 m, E=+0.00 m
+  hover 60 s: true offset east -0.518 m, north 0.011 m, controller's measured offset right -0.0 m, roll -3.5 deg
+  landed 0.00 m from the marker in 78.4 s
+
+Done. Results saved to results_hover_w5_pi.csv
+== wind 5 m/s, p_tc (3 trials)  14:50:28
+/home/lime/landing/trials.py:21: FutureWarning: The 'mavsdk' package has been renamed to 'mavsdk-grpc'. This is the last release of the gRPC wrapper under the 'mavsdk' name: that name now refers to the native MAVSDK binding, which has a different API.
+  To carry on with this API, install 'mavsdk-grpc' and use 'import mavsdk_grpc as mavsdk'. The code is identical, development continues there (including releases for MAVSDK v4), and it installs under a separate import name so it cannot collide with the native binding.
+  To freeze instead, pin 'mavsdk<4' (no further updates).
+  To migrate, see https://mavsdk.mavlink.io/main/en/python/migration.html
+  from mavsdk import System
+Waiting for PX4...
+Waiting for vision_bridge.py...
+
+Trial 1/3: injected GPS error N=+0.00 m, E=+0.00 m
+  hover 60 s: true offset east 0.019 m, north 0.004 m, controller's measured offset right -0.012 m, roll -3.53 deg
+  landed 0.02 m from the marker in 78.8 s
+
+Trial 2/3: injected GPS error N=+0.00 m, E=+0.00 m
+  [takeoff] PX4 altitude 6.35 m lagging - Gazebo altitude 7.31 m used for the takeoff check
+  hover 60 s: true offset east 0.005 m, north -0.001 m, controller's measured offset right -0.0 m, roll -3.51 deg
+  landed 0.03 m from the marker in 77.1 s
+
+Trial 3/3: injected GPS error N=+0.00 m, E=+0.00 m
+  hover 60 s: true offset east 0.008 m, north 0.011 m, controller's measured offset right -0.004 m, roll -3.5 deg
+  landed 0.03 m from the marker in 77.7 s
+
+Done. Results saved to results_hover_w5_p_tc.csv
+== wind 10 m/s  14:55:31
+native wind set: 10.0 m/s from 270 deg (east +10.00 m/s, north +0.00 m/s)
+== wind 10 m/s, p (3 trials)  14:55:36
+/home/lime/landing/trials.py:21: FutureWarning: The 'mavsdk' package has been renamed to 'mavsdk-grpc'. This is the last release of the gRPC wrapper under the 'mavsdk' name: that name now refers to the native MAVSDK binding, which has a different API.
+  To carry on with this API, install 'mavsdk-grpc' and use 'import mavsdk_grpc as mavsdk'. The code is identical, development continues there (including releases for MAVSDK v4), and it installs under a separate import name so it cannot collide with the native binding.
+  To freeze instead, pin 'mavsdk<4' (no further updates).
+  To migrate, see https://mavsdk.mavlink.io/main/en/python/migration.html
+  from mavsdk import System
+Waiting for PX4...
+Waiting for vision_bridge.py...
+
+Trial 1/3: injected GPS error N=+0.00 m, E=+0.00 m
+  hover 60 s: true offset east -1.02 m, north 0.009 m, controller's measured offset right -0.003 m, roll -6.92 deg
+  landed 0.13 m from the marker in 79.5 s
+
+Trial 2/3: injected GPS error N=+0.00 m, E=+0.00 m
+  hover 60 s: true offset east -0.975 m, north 0.007 m, controller's measured offset right 0.001 m, roll -6.91 deg
+  landed 0.14 m from the marker in 77.8 s
+
+Trial 3/3: injected GPS error N=+0.00 m, E=+0.00 m
+  hover 60 s: true offset east -0.978 m, north 0.002 m, controller's measured offset right -0.003 m, roll -6.92 deg
+  landed 0.15 m from the marker in 78.5 s
+
+Done. Results saved to results_hover_w10_p.csv
+== wind 10 m/s, pi (3 trials)  15:00:43
+/home/lime/landing/trials.py:21: FutureWarning: The 'mavsdk' package has been renamed to 'mavsdk-grpc'. This is the last release of the gRPC wrapper under the 'mavsdk' name: that name now refers to the native MAVSDK binding, which has a different API.
+  To carry on with this API, install 'mavsdk-grpc' and use 'import mavsdk_grpc as mavsdk'. The code is identical, development continues there (including releases for MAVSDK v4), and it installs under a separate import name so it cannot collide with the native binding.
+  To freeze instead, pin 'mavsdk<4' (no further updates).
+  To migrate, see https://mavsdk.mavlink.io/main/en/python/migration.html
+  from mavsdk import System
+Waiting for PX4...
+Waiting for vision_bridge.py...
+
+Trial 1/3: injected GPS error N=+0.00 m, E=+0.00 m
+  hover 60 s: true offset east -1.011 m, north 0.009 m, controller's measured offset right 0.003 m, roll -6.91 deg
+  landed 0.02 m from the marker in 77.5 s
+
+Trial 2/3: injected GPS error N=+0.00 m, E=+0.00 m
+  hover 60 s: true offset east -0.926 m, north 0.007 m, controller's measured offset right 0.006 m, roll -6.89 deg
+  landed 0.03 m from the marker in 76.0 s
+
+Trial 3/3: injected GPS error N=+0.00 m, E=+0.00 m
+  [takeoff] PX4 altitude 6.42 m lagging - Gazebo altitude 7.32 m used for the takeoff check
+  hover 60 s: true offset east -1.001 m, north 0.004 m, controller's measured offset right 0.002 m, roll -6.87 deg
+  landed 0.09 m from the marker in 78.5 s
+
+Done. Results saved to results_hover_w10_pi.csv
+== wind 10 m/s, p_tc (3 trials)  15:05:46
+/home/lime/landing/trials.py:21: FutureWarning: The 'mavsdk' package has been renamed to 'mavsdk-grpc'. This is the last release of the gRPC wrapper under the 'mavsdk' name: that name now refers to the native MAVSDK binding, which has a different API.
+  To carry on with this API, install 'mavsdk-grpc' and use 'import mavsdk_grpc as mavsdk'. The code is identical, development continues there (including releases for MAVSDK v4), and it installs under a separate import name so it cannot collide with the native binding.
+  To freeze instead, pin 'mavsdk<4' (no further updates).
+  To migrate, see https://mavsdk.mavlink.io/main/en/python/migration.html
+  from mavsdk import System
+Waiting for PX4...
+Waiting for vision_bridge.py...
+
+Trial 1/3: injected GPS error N=+0.00 m, E=+0.00 m
+  hover 60 s: true offset east 0.013 m, north -0.003 m, controller's measured offset right -0.011 m, roll -6.87 deg
+  landed 0.01 m from the marker in 78.0 s
+
+Trial 2/3: injected GPS error N=+0.00 m, E=+0.00 m
+  hover 60 s: true offset east 0.007 m, north 0.003 m, controller's measured offset right -0.005 m, roll -6.87 deg
+  landed 0.07 m from the marker in 79.0 s
+
+Trial 3/3: injected GPS error N=+0.00 m, E=+0.00 m
+  hover 60 s: true offset east 0.019 m, north 0.012 m, controller's measured offset right -0.018 m, roll -6.86 deg
+  landed 0.04 m from the marker in 77.7 s
+
+Done. Results saved to results_hover_w10_p_tc.csv
+wind cleared (native wind 0 m/s, no force)
+== analysis
+ wind_m_s controller  trials  hover_dx_east_mean_m  hover_dx_east_std_m  hover_dy_north_mean_m  pred_tilt_bias_m  dx_minus_pred_m  measured_right_mean_m  hover_roll_deg  hover_alt_m  landing_error_mean_m  fallbacks
+      5.0          p       3               -0.4897               0.0150                -0.0003           -0.4887          -0.0010                -0.0020         -3.4900       8.0133                0.0943          0
+      5.0         pi       3               -0.4980               0.0205                 0.0107           -0.4955          -0.0025                -0.0017         -3.5033       8.0933                0.0067          0
+      5.0       p_tc       3                0.0107               0.0074                 0.0047           -0.4802           0.4909                -0.0053         -3.5133       7.8200                0.0290          0
+     10.0          p       3               -0.9910               0.0252                 0.0060           -0.9935           0.0025                -0.0017         -6.9167       8.1900                0.1430          0
+     10.0         pi       3               -0.9793               0.0465                 0.0067           -0.9338          -0.0455                 0.0037         -6.8900       7.7267                0.0473          0
+     10.0       p_tc       3                0.0130               0.0060                 0.0040           -0.9903           1.0033                -0.0113         -6.8667       8.2233                0.0413          0
+
+Saved /mnt/c/Users/Lime/Desktop/landing_results/exp4_wind_controller/hover/summary.csv and /mnt/c/Users/Lime/Desktop/landing_results/exp4_wind_controller/hover/exp4_hover_bias.png
+== done: /mnt/c/Users/Lime/Desktop/landing_results/exp4_wind_controller/hover
+wind cleared (native wind 0 m/s, no force)
