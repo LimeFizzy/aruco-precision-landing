@@ -1,0 +1,5 @@
+file,phase,samples,roll_deg,pitch_deg,alt_m,camera_bias_right_m,predicted_alt_tan_roll_m
+wind_check_native_10ms_from270.csv,no_wind,199,-0.0064,-0.0309,8.1258,-0.0055,-0.0009
+wind_check_native_10ms_from270.csv,wind,197,-6.9126,-0.2079,8.1284,-0.9782,-0.9855
+wind_check_native_5ms_from270.csv,no_wind,198,-0.0175,0.0001,8.049,-0.008,-0.0024
+wind_check_native_5ms_from270.csv,wind,198,-3.5101,-0.0719,8.0454,-0.4889,-0.4935
