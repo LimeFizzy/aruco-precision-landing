@@ -1,0 +1,4 @@
+method,trial,sigma_m,gps_err_n_m,gps_err_e_m,dx_east_m,dy_north_m,error_m,time_s,fallback
+aruco,1,1.5,-0.216,-0.259,-0.013,-0.032,0.034,17.5,0
+aruco,2,1.5,-0.167,1.053,0.037,0.003,0.037,18.88,0
+aruco,3,1.5,-0.191,-2.246,0.032,0.003,0.032,18.93,0
