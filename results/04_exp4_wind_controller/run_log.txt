@@ -1,0 +1,910 @@
+== wind 0 m/s  16:23:57
+wind cleared (native wind 0 m/s, no force)
+== wind 0 m/s, p (20 trials)  16:24:01  memory available: 5413 MB
+/home/lime/landing/trials.py:21: FutureWarning: The 'mavsdk' package has been renamed to 'mavsdk-grpc'. This is the last release of the gRPC wrapper under the 'mavsdk' name: that name now refers to the native MAVSDK binding, which has a different API.
+  To carry on with this API, install 'mavsdk-grpc' and use 'import mavsdk_grpc as mavsdk'. The code is identical, development continues there (including releases for MAVSDK v4), and it installs under a separate import name so it cannot collide with the native binding.
+  To freeze instead, pin 'mavsdk<4' (no further updates).
+  To migrate, see https://mavsdk.mavlink.io/main/en/python/migration.html
+  from mavsdk import System
+Waiting for PX4...
+Waiting for vision_bridge.py...
+
+Trial 1/20: injected GPS error N=+0.00 m, E=+0.00 m
+  landed 0.02 m from the marker in 17.3 s
+
+Trial 2/20: injected GPS error N=+0.00 m, E=+0.00 m
+  landed 0.00 m from the marker in 17.2 s
+
+Trial 3/20: injected GPS error N=+0.00 m, E=+0.00 m
+  landed 0.03 m from the marker in 17.1 s
+
+Trial 4/20: injected GPS error N=+0.00 m, E=+0.00 m
+  landed 0.04 m from the marker in 17.1 s
+
+Trial 5/20: injected GPS error N=+0.00 m, E=+0.00 m
+  landed 0.01 m from the marker in 16.3 s
+
+Trial 6/20: injected GPS error N=+0.00 m, E=+0.00 m
+  landed 0.03 m from the marker in 17.2 s
+
+Trial 7/20: injected GPS error N=+0.00 m, E=+0.00 m
+  landed 0.00 m from the marker in 17.2 s
+
+Trial 8/20: injected GPS error N=+0.00 m, E=+0.00 m
+  landed 0.04 m from the marker in 17.3 s
+
+Trial 9/20: injected GPS error N=+0.00 m, E=+0.00 m
+  landed 0.05 m from the marker in 17.2 s
+
+Trial 10/20: injected GPS error N=+0.00 m, E=+0.00 m
+  landed 0.01 m from the marker in 17.1 s
+
+Trial 11/20: injected GPS error N=+0.00 m, E=+0.00 m
+  landed 0.03 m from the marker in 17.1 s
+
+Trial 12/20: injected GPS error N=+0.00 m, E=+0.00 m
+  landed 0.00 m from the marker in 17.3 s
+
+Trial 13/20: injected GPS error N=+0.00 m, E=+0.00 m
+  landed 0.01 m from the marker in 17.3 s
+
+Trial 14/20: injected GPS error N=+0.00 m, E=+0.00 m
+  landed 0.00 m from the marker in 18.0 s
+
+Trial 15/20: injected GPS error N=+0.00 m, E=+0.00 m
+  landed 0.02 m from the marker in 17.5 s
+
+Trial 16/20: injected GPS error N=+0.00 m, E=+0.00 m
+  landed 0.01 m from the marker in 17.1 s
+
+Trial 17/20: injected GPS error N=+0.00 m, E=+0.00 m
+  landed 0.03 m from the marker in 17.1 s
+
+Trial 18/20: injected GPS error N=+0.00 m, E=+0.00 m
+  landed 0.02 m from the marker in 17.2 s
+
+Trial 19/20: injected GPS error N=+0.00 m, E=+0.00 m
+  landed 0.04 m from the marker in 17.0 s
+
+Trial 20/20: injected GPS error N=+0.00 m, E=+0.00 m
+  landed 0.02 m from the marker in 17.0 s
+
+Done. Results saved to results_exp4_w0_p.csv
+== wind 0 m/s, pi (20 trials)  16:36:40  memory available: 4505 MB
+/home/lime/landing/trials.py:21: FutureWarning: The 'mavsdk' package has been renamed to 'mavsdk-grpc'. This is the last release of the gRPC wrapper under the 'mavsdk' name: that name now refers to the native MAVSDK binding, which has a different API.
+  To carry on with this API, install 'mavsdk-grpc' and use 'import mavsdk_grpc as mavsdk'. The code is identical, development continues there (including releases for MAVSDK v4), and it installs under a separate import name so it cannot collide with the native binding.
+  To freeze instead, pin 'mavsdk<4' (no further updates).
+  To migrate, see https://mavsdk.mavlink.io/main/en/python/migration.html
+  from mavsdk import System
+Waiting for PX4...
+Waiting for vision_bridge.py...
+
+Trial 1/20: injected GPS error N=+0.00 m, E=+0.00 m
+  landed 0.02 m from the marker in 17.4 s
+
+Trial 2/20: injected GPS error N=+0.00 m, E=+0.00 m
+  landed 0.02 m from the marker in 17.3 s
+
+Trial 3/20: injected GPS error N=+0.00 m, E=+0.00 m
+  landed 0.02 m from the marker in 17.2 s
+
+Trial 4/20: injected GPS error N=+0.00 m, E=+0.00 m
+  landed 0.02 m from the marker in 17.3 s
+
+Trial 5/20: injected GPS error N=+0.00 m, E=+0.00 m
+  landed 0.03 m from the marker in 17.2 s
+
+Trial 6/20: injected GPS error N=+0.00 m, E=+0.00 m
+  landed 0.04 m from the marker in 17.2 s
+
+Trial 7/20: injected GPS error N=+0.00 m, E=+0.00 m
+  landed 0.03 m from the marker in 17.2 s
+
+Trial 8/20: injected GPS error N=+0.00 m, E=+0.00 m
+  landed 0.03 m from the marker in 18.3 s
+
+Trial 9/20: injected GPS error N=+0.00 m, E=+0.00 m
+  landed 0.05 m from the marker in 17.7 s
+
+Trial 10/20: injected GPS error N=+0.00 m, E=+0.00 m
+  landed 0.01 m from the marker in 17.3 s
+
+Trial 11/20: injected GPS error N=+0.00 m, E=+0.00 m
+  landed 0.00 m from the marker in 17.1 s
+
+Trial 12/20: injected GPS error N=+0.00 m, E=+0.00 m
+  landed 0.03 m from the marker in 17.1 s
+
+Trial 13/20: injected GPS error N=+0.00 m, E=+0.00 m
+  landed 0.04 m from the marker in 17.3 s
+
+Trial 14/20: injected GPS error N=+0.00 m, E=+0.00 m
+  landed 0.04 m from the marker in 17.0 s
+
+Trial 15/20: injected GPS error N=+0.00 m, E=+0.00 m
+  landed 0.04 m from the marker in 17.3 s
+
+Trial 16/20: injected GPS error N=+0.00 m, E=+0.00 m
+  landed 0.03 m from the marker in 17.1 s
+
+Trial 17/20: injected GPS error N=+0.00 m, E=+0.00 m
+  landed 0.01 m from the marker in 17.3 s
+
+Trial 18/20: injected GPS error N=+0.00 m, E=+0.00 m
+  landed 0.01 m from the marker in 17.0 s
+
+Trial 19/20: injected GPS error N=+0.00 m, E=+0.00 m
+  [takeoff] PX4 altitude 6.37 m lagging - Gazebo altitude 7.30 m used for the takeoff check
+  landed 0.02 m from the marker in 17.2 s
+
+Trial 20/20: injected GPS error N=+0.00 m, E=+0.00 m
+  landed 0.02 m from the marker in 17.1 s
+
+Done. Results saved to results_exp4_w0_pi.csv
+== wind 0 m/s, p_tc (20 trials)  16:49:19  memory available: 3619 MB
+/home/lime/landing/trials.py:21: FutureWarning: The 'mavsdk' package has been renamed to 'mavsdk-grpc'. This is the last release of the gRPC wrapper under the 'mavsdk' name: that name now refers to the native MAVSDK binding, which has a different API.
+  To carry on with this API, install 'mavsdk-grpc' and use 'import mavsdk_grpc as mavsdk'. The code is identical, development continues there (including releases for MAVSDK v4), and it installs under a separate import name so it cannot collide with the native binding.
+  To freeze instead, pin 'mavsdk<4' (no further updates).
+  To migrate, see https://mavsdk.mavlink.io/main/en/python/migration.html
+  from mavsdk import System
+Waiting for PX4...
+Waiting for vision_bridge.py...
+
+Trial 1/20: injected GPS error N=+0.00 m, E=+0.00 m
+  landed 0.03 m from the marker in 17.2 s
+
+Trial 2/20: injected GPS error N=+0.00 m, E=+0.00 m
+  landed 0.02 m from the marker in 17.1 s
+
+Trial 3/20: injected GPS error N=+0.00 m, E=+0.00 m
+  landed 0.00 m from the marker in 17.4 s
+
+Trial 4/20: injected GPS error N=+0.00 m, E=+0.00 m
+  landed 0.02 m from the marker in 17.6 s
+
+Trial 5/20: injected GPS error N=+0.00 m, E=+0.00 m
+  landed 0.01 m from the marker in 17.3 s
+
+Trial 6/20: injected GPS error N=+0.00 m, E=+0.00 m
+  landed 0.01 m from the marker in 17.6 s
+
+Trial 7/20: injected GPS error N=+0.00 m, E=+0.00 m
+  landed 0.02 m from the marker in 17.2 s
+
+Trial 8/20: injected GPS error N=+0.00 m, E=+0.00 m
+  landed 0.02 m from the marker in 17.4 s
+
+Trial 9/20: injected GPS error N=+0.00 m, E=+0.00 m
+  landed 0.03 m from the marker in 17.3 s
+
+Trial 10/20: injected GPS error N=+0.00 m, E=+0.00 m
+  landed 0.02 m from the marker in 17.3 s
+
+Trial 11/20: injected GPS error N=+0.00 m, E=+0.00 m
+  landed 0.01 m from the marker in 17.4 s
+
+Trial 12/20: injected GPS error N=+0.00 m, E=+0.00 m
+  landed 0.04 m from the marker in 17.4 s
+
+Trial 13/20: injected GPS error N=+0.00 m, E=+0.00 m
+  landed 0.03 m from the marker in 17.3 s
+
+Trial 14/20: injected GPS error N=+0.00 m, E=+0.00 m
+  landed 0.03 m from the marker in 17.7 s
+
+Trial 15/20: injected GPS error N=+0.00 m, E=+0.00 m
+  landed 0.01 m from the marker in 17.3 s
+
+Trial 16/20: injected GPS error N=+0.00 m, E=+0.00 m
+  landed 0.01 m from the marker in 17.2 s
+
+Trial 17/20: injected GPS error N=+0.00 m, E=+0.00 m
+  landed 0.01 m from the marker in 17.1 s
+
+Trial 18/20: injected GPS error N=+0.00 m, E=+0.00 m
+  landed 0.00 m from the marker in 17.2 s
+
+Trial 19/20: injected GPS error N=+0.00 m, E=+0.00 m
+  landed 0.02 m from the marker in 17.6 s
+
+Trial 20/20: injected GPS error N=+0.00 m, E=+0.00 m
+  landed 0.02 m from the marker in 17.3 s
+
+Done. Results saved to results_exp4_w0_p_tc.csv
+== wind 5 m/s  17:01:58
+native wind set: 5.0 m/s from 270 deg (east +5.00 m/s, north +0.00 m/s)
+== wind 5 m/s, p (20 trials)  17:02:03  memory available: 2744 MB
+/home/lime/landing/trials.py:21: FutureWarning: The 'mavsdk' package has been renamed to 'mavsdk-grpc'. This is the last release of the gRPC wrapper under the 'mavsdk' name: that name now refers to the native MAVSDK binding, which has a different API.
+  To carry on with this API, install 'mavsdk-grpc' and use 'import mavsdk_grpc as mavsdk'. The code is identical, development continues there (including releases for MAVSDK v4), and it installs under a separate import name so it cannot collide with the native binding.
+  To freeze instead, pin 'mavsdk<4' (no further updates).
+  To migrate, see https://mavsdk.mavlink.io/main/en/python/migration.html
+  from mavsdk import System
+Waiting for PX4...
+Waiting for vision_bridge.py...
+
+Trial 1/20: injected GPS error N=+0.00 m, E=+0.00 m
+  landed 0.07 m from the marker in 18.8 s
+
+Trial 2/20: injected GPS error N=+0.00 m, E=+0.00 m
+  landed 0.07 m from the marker in 17.6 s
+
+Trial 3/20: injected GPS error N=+0.00 m, E=+0.00 m
+  landed 0.05 m from the marker in 18.2 s
+
+Trial 4/20: injected GPS error N=+0.00 m, E=+0.00 m
+  landed 0.05 m from the marker in 17.9 s
+
+Trial 5/20: injected GPS error N=+0.00 m, E=+0.00 m
+  landed 0.09 m from the marker in 18.3 s
+
+Trial 6/20: injected GPS error N=+0.00 m, E=+0.00 m
+  landed 0.07 m from the marker in 18.1 s
+
+Trial 7/20: injected GPS error N=+0.00 m, E=+0.00 m
+  landed 0.07 m from the marker in 18.3 s
+
+Trial 8/20: injected GPS error N=+0.00 m, E=+0.00 m
+  landed 0.06 m from the marker in 18.4 s
+
+Trial 9/20: injected GPS error N=+0.00 m, E=+0.00 m
+  landed 0.08 m from the marker in 17.2 s
+
+Trial 10/20: injected GPS error N=+0.00 m, E=+0.00 m
+  landed 0.07 m from the marker in 17.2 s
+
+Trial 11/20: injected GPS error N=+0.00 m, E=+0.00 m
+  landed 0.05 m from the marker in 18.3 s
+
+Trial 12/20: injected GPS error N=+0.00 m, E=+0.00 m
+  landed 0.07 m from the marker in 17.7 s
+
+Trial 13/20: injected GPS error N=+0.00 m, E=+0.00 m
+  landed 0.07 m from the marker in 18.3 s
+
+Trial 14/20: injected GPS error N=+0.00 m, E=+0.00 m
+  landed 0.05 m from the marker in 18.6 s
+
+Trial 15/20: injected GPS error N=+0.00 m, E=+0.00 m
+  landed 0.08 m from the marker in 18.2 s
+
+Trial 16/20: injected GPS error N=+0.00 m, E=+0.00 m
+  landed 0.05 m from the marker in 18.2 s
+
+Trial 17/20: injected GPS error N=+0.00 m, E=+0.00 m
+  landed 0.06 m from the marker in 18.0 s
+
+Trial 18/20: injected GPS error N=+0.00 m, E=+0.00 m
+  landed 0.04 m from the marker in 18.1 s
+
+Trial 19/20: injected GPS error N=+0.00 m, E=+0.00 m
+  landed 0.08 m from the marker in 18.1 s
+
+Trial 20/20: injected GPS error N=+0.00 m, E=+0.00 m
+  landed 0.06 m from the marker in 18.3 s
+
+Done. Results saved to results_exp4_w5_p.csv
+== wind 5 m/s, pi (20 trials)  17:14:57  memory available: 1667 MB
+/home/lime/landing/trials.py:21: FutureWarning: The 'mavsdk' package has been renamed to 'mavsdk-grpc'. This is the last release of the gRPC wrapper under the 'mavsdk' name: that name now refers to the native MAVSDK binding, which has a different API.
+  To carry on with this API, install 'mavsdk-grpc' and use 'import mavsdk_grpc as mavsdk'. The code is identical, development continues there (including releases for MAVSDK v4), and it installs under a separate import name so it cannot collide with the native binding.
+  To freeze instead, pin 'mavsdk<4' (no further updates).
+  To migrate, see https://mavsdk.mavlink.io/main/en/python/migration.html
+  from mavsdk import System
+Waiting for PX4...
+Waiting for vision_bridge.py...
+
+Trial 1/20: injected GPS error N=+0.00 m, E=+0.00 m
+  landed 0.07 m from the marker in 18.2 s
+
+Trial 2/20: injected GPS error N=+0.00 m, E=+0.00 m
+  landed 0.04 m from the marker in 18.0 s
+
+Trial 3/20: injected GPS error N=+0.00 m, E=+0.00 m
+  landed 0.02 m from the marker in 16.9 s
+
+Trial 4/20: injected GPS error N=+0.00 m, E=+0.00 m
+  landed 0.03 m from the marker in 18.1 s
+
+Trial 5/20: injected GPS error N=+0.00 m, E=+0.00 m
+  landed 0.04 m from the marker in 16.6 s
+
+Trial 6/20: injected GPS error N=+0.00 m, E=+0.00 m
+  landed 0.03 m from the marker in 17.8 s
+
+Trial 7/20: injected GPS error N=+0.00 m, E=+0.00 m
+  [takeoff] PX4 altitude 6.38 m lagging - Gazebo altitude 7.33 m used for the takeoff check
+  landed 0.02 m from the marker in 18.2 s
+
+Trial 8/20: injected GPS error N=+0.00 m, E=+0.00 m
+  landed 0.02 m from the marker in 18.3 s
+
+Trial 9/20: injected GPS error N=+0.00 m, E=+0.00 m
+  [takeoff] PX4 altitude 6.46 m lagging - Gazebo altitude 7.32 m used for the takeoff check
+  landed 0.02 m from the marker in 17.6 s
+
+Trial 10/20: injected GPS error N=+0.00 m, E=+0.00 m
+  landed 0.03 m from the marker in 17.0 s
+
+Trial 11/20: injected GPS error N=+0.00 m, E=+0.00 m
+  landed 0.05 m from the marker in 18.9 s
+
+Trial 12/20: injected GPS error N=+0.00 m, E=+0.00 m
+  landed 0.04 m from the marker in 18.6 s
+
+Trial 13/20: injected GPS error N=+0.00 m, E=+0.00 m
+  landed 0.02 m from the marker in 18.5 s
+
+Trial 14/20: injected GPS error N=+0.00 m, E=+0.00 m
+  landed 0.03 m from the marker in 18.4 s
+
+Trial 15/20: injected GPS error N=+0.00 m, E=+0.00 m
+  landed 0.04 m from the marker in 18.6 s
+
+Trial 16/20: injected GPS error N=+0.00 m, E=+0.00 m
+  landed 0.01 m from the marker in 18.8 s
+
+Trial 17/20: injected GPS error N=+0.00 m, E=+0.00 m
+  landed 0.02 m from the marker in 18.3 s
+
+Trial 18/20: injected GPS error N=+0.00 m, E=+0.00 m
+  landed 0.03 m from the marker in 17.3 s
+
+Trial 19/20: injected GPS error N=+0.00 m, E=+0.00 m
+  landed 0.04 m from the marker in 18.3 s
+
+Trial 20/20: injected GPS error N=+0.00 m, E=+0.00 m
+  landed 0.03 m from the marker in 18.5 s
+
+Done. Results saved to results_exp4_w5_pi.csv
+== wind 5 m/s, p_tc (20 trials)  17:27:56  memory available: 545 MB
+/home/lime/landing/trials.py:21: FutureWarning: The 'mavsdk' package has been renamed to 'mavsdk-grpc'. This is the last release of the gRPC wrapper under the 'mavsdk' name: that name now refers to the native MAVSDK binding, which has a different API.
+  To carry on with this API, install 'mavsdk-grpc' and use 'import mavsdk_grpc as mavsdk'. The code is identical, development continues there (including releases for MAVSDK v4), and it installs under a separate import name so it cannot collide with the native binding.
+  To freeze instead, pin 'mavsdk<4' (no further updates).
+  To migrate, see https://mavsdk.mavlink.io/main/en/python/migration.html
+  from mavsdk import System
+== wind 0 m/s: all cells complete - skipped
+== wind 5 m/s  17:28:35
+native wind set: 5.0 m/s from 270 deg (east +5.00 m/s, north +0.00 m/s)
+== results_exp4_w5_p.csv complete - skipped
+== results_exp4_w5_pi.csv complete - skipped
+== wind 5 m/s, p_tc (20 trials)  17:28:40  memory available: 6839 MB
+/home/lime/landing/trials.py:21: FutureWarning: The 'mavsdk' package has been renamed to 'mavsdk-grpc'. This is the last release of the gRPC wrapper under the 'mavsdk' name: that name now refers to the native MAVSDK binding, which has a different API.
+  To carry on with this API, install 'mavsdk-grpc' and use 'import mavsdk_grpc as mavsdk'. The code is identical, development continues there (including releases for MAVSDK v4), and it installs under a separate import name so it cannot collide with the native binding.
+  To freeze instead, pin 'mavsdk<4' (no further updates).
+  To migrate, see https://mavsdk.mavlink.io/main/en/python/migration.html
+  from mavsdk import System
+Waiting for PX4...
+Waiting for vision_bridge.py...
+
+Trial 1/20: injected GPS error N=+0.00 m, E=+0.00 m
+  landed 0.04 m from the marker in 17.9 s
+
+Trial 2/20: injected GPS error N=+0.00 m, E=+0.00 m
+  landed 0.07 m from the marker in 17.4 s
+
+Trial 3/20: injected GPS error N=+0.00 m, E=+0.00 m
+  landed 0.02 m from the marker in 18.0 s
+
+Trial 4/20: injected GPS error N=+0.00 m, E=+0.00 m
+  landed 0.04 m from the marker in 17.5 s
+
+Trial 5/20: injected GPS error N=+0.00 m, E=+0.00 m
+  landed 0.03 m from the marker in 17.0 s
+
+Trial 6/20: injected GPS error N=+0.00 m, E=+0.00 m
+  landed 0.06 m from the marker in 17.2 s
+
+Trial 7/20: injected GPS error N=+0.00 m, E=+0.00 m
+  landed 0.07 m from the marker in 17.3 s
+
+Trial 8/20: injected GPS error N=+0.00 m, E=+0.00 m
+  landed 0.04 m from the marker in 16.9 s
+
+Trial 9/20: injected GPS error N=+0.00 m, E=+0.00 m
+  landed 0.03 m from the marker in 17.2 s
+
+Trial 10/20: injected GPS error N=+0.00 m, E=+0.00 m
+  landed 0.06 m from the marker in 17.7 s
+
+Trial 11/20: injected GPS error N=+0.00 m, E=+0.00 m
+  landed 0.04 m from the marker in 17.5 s
+
+Trial 12/20: injected GPS error N=+0.00 m, E=+0.00 m
+  landed 0.03 m from the marker in 18.0 s
+
+Trial 13/20: injected GPS error N=+0.00 m, E=+0.00 m
+  landed 0.02 m from the marker in 17.3 s
+
+Trial 14/20: injected GPS error N=+0.00 m, E=+0.00 m
+  landed 0.04 m from the marker in 17.3 s
+
+Trial 15/20: injected GPS error N=+0.00 m, E=+0.00 m
+  landed 0.05 m from the marker in 18.1 s
+
+Trial 16/20: injected GPS error N=+0.00 m, E=+0.00 m
+  landed 0.04 m from the marker in 17.4 s
+
+Trial 17/20: injected GPS error N=+0.00 m, E=+0.00 m
+  landed 0.00 m from the marker in 17.2 s
+
+Trial 18/20: injected GPS error N=+0.00 m, E=+0.00 m
+  landed 0.04 m from the marker in 17.3 s
+
+Trial 19/20: injected GPS error N=+0.00 m, E=+0.00 m
+  landed 0.07 m from the marker in 17.4 s
+
+Trial 20/20: injected GPS error N=+0.00 m, E=+0.00 m
+  landed 0.05 m from the marker in 17.7 s
+
+Done. Results saved to results_exp4_w5_p_tc.csv
+== wind 10 m/s  17:41:24
+native wind set: 10.0 m/s from 270 deg (east +10.00 m/s, north +0.00 m/s)
+== wind 10 m/s, p (20 trials)  17:41:29  memory available: 5767 MB
+/home/lime/landing/trials.py:21: FutureWarning: The 'mavsdk' package has been renamed to 'mavsdk-grpc'. This is the last release of the gRPC wrapper under the 'mavsdk' name: that name now refers to the native MAVSDK binding, which has a different API.
+  To carry on with this API, install 'mavsdk-grpc' and use 'import mavsdk_grpc as mavsdk'. The code is identical, development continues there (including releases for MAVSDK v4), and it installs under a separate import name so it cannot collide with the native binding.
+  To freeze instead, pin 'mavsdk<4' (no further updates).
+  To migrate, see https://mavsdk.mavlink.io/main/en/python/migration.html
+  from mavsdk import System
+Waiting for PX4...
+Waiting for vision_bridge.py...
+
+Trial 1/20: injected GPS error N=+0.00 m, E=+0.00 m
+  landed 0.09 m from the marker in 18.6 s
+
+Trial 2/20: injected GPS error N=+0.00 m, E=+0.00 m
+  landed 0.11 m from the marker in 20.2 s
+
+Trial 3/20: injected GPS error N=+0.00 m, E=+0.00 m
+  landed 0.11 m from the marker in 18.9 s
+
+Trial 4/20: injected GPS error N=+0.00 m, E=+0.00 m
+  landed 0.12 m from the marker in 18.6 s
+
+Trial 5/20: injected GPS error N=+0.00 m, E=+0.00 m
+  landed 0.14 m from the marker in 18.2 s
+
+Trial 6/20: injected GPS error N=+0.00 m, E=+0.00 m
+  landed 0.11 m from the marker in 19.0 s
+
+Trial 7/20: injected GPS error N=+0.00 m, E=+0.00 m
+  landed 0.11 m from the marker in 19.5 s
+
+Trial 8/20: injected GPS error N=+0.00 m, E=+0.00 m
+  landed 0.15 m from the marker in 19.4 s
+
+Trial 9/20: injected GPS error N=+0.00 m, E=+0.00 m
+  [takeoff] PX4 altitude 6.43 m lagging - Gazebo altitude 7.32 m used for the takeoff check
+  landed 0.12 m from the marker in 19.2 s
+
+Trial 10/20: injected GPS error N=+0.00 m, E=+0.00 m
+  landed 0.10 m from the marker in 18.8 s
+
+Trial 11/20: injected GPS error N=+0.00 m, E=+0.00 m
+  landed 0.14 m from the marker in 19.0 s
+
+Trial 12/20: injected GPS error N=+0.00 m, E=+0.00 m
+  landed 0.11 m from the marker in 19.1 s
+
+Trial 13/20: injected GPS error N=+0.00 m, E=+0.00 m
+  landed 0.14 m from the marker in 18.5 s
+
+Trial 14/20: injected GPS error N=+0.00 m, E=+0.00 m
+  landed 0.14 m from the marker in 19.2 s
+
+Trial 15/20: injected GPS error N=+0.00 m, E=+0.00 m
+  landed 0.12 m from the marker in 19.4 s
+
+Trial 16/20: injected GPS error N=+0.00 m, E=+0.00 m
+  [takeoff] PX4 altitude 6.34 m lagging - Gazebo altitude 7.32 m used for the takeoff check
+  landed 0.10 m from the marker in 19.1 s
+
+Trial 17/20: injected GPS error N=+0.00 m, E=+0.00 m
+  landed 0.10 m from the marker in 19.0 s
+
+Trial 18/20: injected GPS error N=+0.00 m, E=+0.00 m
+  landed 0.13 m from the marker in 18.9 s
+
+Trial 19/20: injected GPS error N=+0.00 m, E=+0.00 m
+  landed 0.14 m from the marker in 20.3 s
+
+Trial 20/20: injected GPS error N=+0.00 m, E=+0.00 m
+  landed 0.12 m from the marker in 19.6 s
+
+Done. Results saved to results_exp4_w10_p.csv
+== wind 10 m/s, pi (20 trials)  17:55:13  memory available: 4554 MB
+/home/lime/landing/trials.py:21: FutureWarning: The 'mavsdk' package has been renamed to 'mavsdk-grpc'. This is the last release of the gRPC wrapper under the 'mavsdk' name: that name now refers to the native MAVSDK binding, which has a different API.
+  To carry on with this API, install 'mavsdk-grpc' and use 'import mavsdk_grpc as mavsdk'. The code is identical, development continues there (including releases for MAVSDK v4), and it installs under a separate import name so it cannot collide with the native binding.
+  To freeze instead, pin 'mavsdk<4' (no further updates).
+  To migrate, see https://mavsdk.mavlink.io/main/en/python/migration.html
+  from mavsdk import System
+Waiting for PX4...
+Waiting for vision_bridge.py...
+
+Trial 1/20: injected GPS error N=+0.00 m, E=+0.00 m
+  landed 0.02 m from the marker in 20.3 s
+
+Trial 2/20: injected GPS error N=+0.00 m, E=+0.00 m
+  landed 0.01 m from the marker in 20.4 s
+
+Trial 3/20: injected GPS error N=+0.00 m, E=+0.00 m
+  landed 0.03 m from the marker in 21.0 s
+
+Trial 4/20: injected GPS error N=+0.00 m, E=+0.00 m
+  landed 0.03 m from the marker in 20.1 s
+
+Trial 5/20: injected GPS error N=+0.00 m, E=+0.00 m
+  landed 0.05 m from the marker in 19.6 s
+
+Trial 6/20: injected GPS error N=+0.00 m, E=+0.00 m
+  landed 0.00 m from the marker in 19.1 s
+
+Trial 7/20: injected GPS error N=+0.00 m, E=+0.00 m
+  landed 0.03 m from the marker in 20.2 s
+
+Trial 8/20: injected GPS error N=+0.00 m, E=+0.00 m
+  landed 0.06 m from the marker in 20.3 s
+
+Trial 9/20: injected GPS error N=+0.00 m, E=+0.00 m
+  landed 0.04 m from the marker in 20.2 s
+
+Trial 10/20: injected GPS error N=+0.00 m, E=+0.00 m
+  landed 0.02 m from the marker in 20.7 s
+
+Trial 11/20: injected GPS error N=+0.00 m, E=+0.00 m
+  landed 0.01 m from the marker in 20.2 s
+
+Trial 12/20: injected GPS error N=+0.00 m, E=+0.00 m
+  landed 0.03 m from the marker in 19.8 s
+
+Trial 13/20: injected GPS error N=+0.00 m, E=+0.00 m
+  landed 0.02 m from the marker in 20.5 s
+
+Trial 14/20: injected GPS error N=+0.00 m, E=+0.00 m
+  landed 0.01 m from the marker in 20.7 s
+
+Trial 15/20: injected GPS error N=+0.00 m, E=+0.00 m
+  landed 0.04 m from the marker in 19.0 s
+
+Trial 16/20: injected GPS error N=+0.00 m, E=+0.00 m
+  landed 0.01 m from the marker in 20.8 s
+
+Trial 17/20: injected GPS error N=+0.00 m, E=+0.00 m
+  landed 0.04 m from the marker in 20.0 s
+
+Trial 18/20: injected GPS error N=+0.00 m, E=+0.00 m
+  landed 0.03 m from the marker in 20.0 s
+
+Trial 19/20: injected GPS error N=+0.00 m, E=+0.00 m
+  landed 0.06 m from the marker in 19.8 s
+
+Trial 20/20: injected GPS error N=+0.00 m, E=+0.00 m
+  landed 0.01 m from the marker in 19.2 s
+
+Done. Results saved to results_exp4_w10_pi.csv
+== wind 10 m/s, p_tc (20 trials)  18:09:37  memory available: 3366 MB
+/home/lime/landing/trials.py:21: FutureWarning: The 'mavsdk' package has been renamed to 'mavsdk-grpc'. This is the last release of the gRPC wrapper under the 'mavsdk' name: that name now refers to the native MAVSDK binding, which has a different API.
+  To carry on with this API, install 'mavsdk-grpc' and use 'import mavsdk_grpc as mavsdk'. The code is identical, development continues there (including releases for MAVSDK v4), and it installs under a separate import name so it cannot collide with the native binding.
+  To freeze instead, pin 'mavsdk<4' (no further updates).
+  To migrate, see https://mavsdk.mavlink.io/main/en/python/migration.html
+  from mavsdk import System
+Waiting for PX4...
+Waiting for vision_bridge.py...
+
+Trial 1/20: injected GPS error N=+0.00 m, E=+0.00 m
+  landed 0.05 m from the marker in 17.4 s
+
+Trial 2/20: injected GPS error N=+0.00 m, E=+0.00 m
+  landed 0.07 m from the marker in 17.2 s
+
+Trial 3/20: injected GPS error N=+0.00 m, E=+0.00 m
+  landed 0.05 m from the marker in 17.6 s
+
+Trial 4/20: injected GPS error N=+0.00 m, E=+0.00 m
+  landed 0.05 m from the marker in 18.2 s
+
+Trial 5/20: injected GPS error N=+0.00 m, E=+0.00 m
+  landed 0.06 m from the marker in 18.3 s
+
+Trial 6/20: injected GPS error N=+0.00 m, E=+0.00 m
+  landed 0.06 m from the marker in 17.1 s
+
+Trial 7/20: injected GPS error N=+0.00 m, E=+0.00 m
+  landed 0.05 m from the marker in 17.4 s
+
+Trial 8/20: injected GPS error N=+0.00 m, E=+0.00 m
+  [takeoff] PX4 altitude 6.39 m lagging - Gazebo altitude 7.31 m used for the takeoff check
+  landed 0.06 m from the marker in 17.0 s
+
+Trial 9/20: injected GPS error N=+0.00 m, E=+0.00 m
+  [takeoff] PX4 altitude 6.40 m lagging - Gazebo altitude 7.35 m used for the takeoff check
+  landed 0.08 m from the marker in 17.4 s
+
+Trial 10/20: injected GPS error N=+0.00 m, E=+0.00 m
+  landed 0.05 m from the marker in 17.2 s
+
+Trial 11/20: injected GPS error N=+0.00 m, E=+0.00 m
+  landed 0.09 m from the marker in 17.5 s
+
+Trial 12/20: injected GPS error N=+0.00 m, E=+0.00 m
+  [takeoff] PX4 altitude 6.48 m lagging - Gazebo altitude 7.32 m used for the takeoff check
+  landed 0.06 m from the marker in 17.2 s
+
+Trial 13/20: injected GPS error N=+0.00 m, E=+0.00 m
+  landed 0.04 m from the marker in 17.4 s
+
+Trial 14/20: injected GPS error N=+0.00 m, E=+0.00 m
+  landed 0.06 m from the marker in 18.0 s
+
+Trial 15/20: injected GPS error N=+0.00 m, E=+0.00 m
+  landed 0.05 m from the marker in 17.4 s
+
+Trial 16/20: injected GPS error N=+0.00 m, E=+0.00 m
+  landed 0.04 m from the marker in 18.2 s
+
+Trial 17/20: injected GPS error N=+0.00 m, E=+0.00 m
+  landed 0.08 m from the marker in 17.1 s
+
+Trial 18/20: injected GPS error N=+0.00 m, E=+0.00 m
+  landed 0.08 m from the marker in 17.3 s
+
+Trial 19/20: injected GPS error N=+0.00 m, E=+0.00 m
+  landed 0.03 m from the marker in 17.0 s
+
+Trial 20/20: injected GPS error N=+0.00 m, E=+0.00 m
+  landed 0.04 m from the marker in 16.0 s
+
+Done. Results saved to results_exp4_w10_p_tc.csv
+wind cleared (native wind 0 m/s, no force)
+== analysis
+ wind_m_s controller  trials  mean_error_m  ci95_low_m  ci95_high_m  std_error_m  median_error_m  p95_error_m  max_error_m  mean_dx_east_m  mean_dy_north_m  upwind_pct  mean_time_s  fallbacks  telem_restarts  alt_fallbacks  roll_mean_deg  pred_bias_handoff_m p_vs_P_error p_vs_P_east
+      0.0          p      20        0.0217      0.0157       0.0279       0.0143          0.0200       0.0434        0.051         -0.0076           0.0034        70.0      17.1855          0               0              0         0.0510               0.0007                         
+      0.0         pi      20        0.0258      0.0205       0.0313       0.0125          0.0250       0.0427        0.055          0.0034          -0.0021        30.0      17.2700          0               0              1         0.0495               0.0007       0.2973     0.04971
+      0.0       p_tc      20        0.0183      0.0143       0.0225       0.0098          0.0185       0.0332        0.038          0.0021           0.0015        55.0      17.3480          0               0              0         0.0515               0.0007       0.5514      0.1071
+      5.0          p      20        0.0648      0.0592       0.0705       0.0131          0.0665       0.0842        0.088         -0.0606          -0.0002       100.0      18.0725          0               0              0        -3.4405               0.0481                         
+      5.0         pi      20        0.0310      0.0256       0.0371       0.0134          0.0280       0.0490        0.067          0.0084          -0.0042        30.0      18.0475          0               0              2        -3.4060               0.0476    4.788e-07   6.748e-08
+      5.0       p_tc      20        0.0416      0.0343       0.0489       0.0173          0.0390       0.0653        0.071          0.0377           0.0008         5.0      17.4635          0               0              0        -3.5090               0.0491    0.0001017   6.786e-08
+     10.0          p      20        0.1200      0.1128       0.1272       0.0167          0.1200       0.1422        0.146         -0.1187          -0.0058       100.0      19.1280          0               0              2        -6.9290               0.0972                         
+     10.0         pi      20        0.0273      0.0202       0.0350       0.0176          0.0270       0.0592        0.063          0.0057          -0.0128        30.0      20.0920          0               0              0        -6.9155               0.0970    6.757e-08   6.748e-08
+     10.0       p_tc      20        0.0572      0.0511       0.0636       0.0144          0.0550       0.0794        0.086          0.0542          -0.0017         0.0      17.3900          0               0              3        -6.9160               0.0970    6.738e-08     6.7e-08
+
+Saved /mnt/c/Users/Lime/Desktop/landing_results/exp4_wind_controller/summary.csv and /mnt/c/Users/Lime/Desktop/landing_results/exp4_wind_controller/exp4_wind_controller.png
+== done: /mnt/c/Users/Lime/Desktop/landing_results/exp4_wind_controller
+wind cleared (native wind 0 m/s, no force)
+== wind 0 m/s  20:04:35
+wind cleared (native wind 0 m/s, no force)
+== wind 0 m/s, pi_tc (20 trials)  20:04:40  memory available: 6829 MB
+/home/lime/landing/trials.py:21: FutureWarning: The 'mavsdk' package has been renamed to 'mavsdk-grpc'. This is the last release of the gRPC wrapper under the 'mavsdk' name: that name now refers to the native MAVSDK binding, which has a different API.
+  To carry on with this API, install 'mavsdk-grpc' and use 'import mavsdk_grpc as mavsdk'. The code is identical, development continues there (including releases for MAVSDK v4), and it installs under a separate import name so it cannot collide with the native binding.
+  To freeze instead, pin 'mavsdk<4' (no further updates).
+  To migrate, see https://mavsdk.mavlink.io/main/en/python/migration.html
+  from mavsdk import System
+Waiting for PX4...
+Waiting for vision_bridge.py...
+
+Trial 1/20: injected GPS error N=+0.00 m, E=+0.00 m
+  landed 0.02 m from the marker in 18.5 s
+
+Trial 2/20: injected GPS error N=+0.00 m, E=+0.00 m
+  landed 0.05 m from the marker in 17.3 s
+
+Trial 3/20: injected GPS error N=+0.00 m, E=+0.00 m
+  landed 0.03 m from the marker in 17.6 s
+
+Trial 4/20: injected GPS error N=+0.00 m, E=+0.00 m
+  landed 0.03 m from the marker in 16.8 s
+
+Trial 5/20: injected GPS error N=+0.00 m, E=+0.00 m
+  landed 0.03 m from the marker in 17.0 s
+
+Trial 6/20: injected GPS error N=+0.00 m, E=+0.00 m
+  [takeoff] PX4 altitude 7.22 m lagging - Gazebo altitude 7.30 m used for the takeoff check
+  landed 0.05 m from the marker in 17.4 s
+
+Trial 7/20: injected GPS error N=+0.00 m, E=+0.00 m
+  landed 0.03 m from the marker in 17.2 s
+
+Trial 8/20: injected GPS error N=+0.00 m, E=+0.00 m
+  landed 0.02 m from the marker in 17.2 s
+
+Trial 9/20: injected GPS error N=+0.00 m, E=+0.00 m
+  landed 0.05 m from the marker in 17.3 s
+
+Trial 10/20: injected GPS error N=+0.00 m, E=+0.00 m
+  landed 0.03 m from the marker in 17.1 s
+
+Trial 11/20: injected GPS error N=+0.00 m, E=+0.00 m
+  landed 0.04 m from the marker in 17.8 s
+
+Trial 12/20: injected GPS error N=+0.00 m, E=+0.00 m
+  landed 0.02 m from the marker in 17.0 s
+
+Trial 13/20: injected GPS error N=+0.00 m, E=+0.00 m
+  landed 0.02 m from the marker in 17.1 s
+
+Trial 14/20: injected GPS error N=+0.00 m, E=+0.00 m
+  landed 0.03 m from the marker in 17.3 s
+
+Trial 15/20: injected GPS error N=+0.00 m, E=+0.00 m
+  landed 0.01 m from the marker in 17.2 s
+
+Trial 16/20: injected GPS error N=+0.00 m, E=+0.00 m
+  landed 0.03 m from the marker in 17.0 s
+
+Trial 17/20: injected GPS error N=+0.00 m, E=+0.00 m
+  landed 0.03 m from the marker in 17.9 s
+
+Trial 18/20: injected GPS error N=+0.00 m, E=+0.00 m
+  landed 0.01 m from the marker in 17.2 s
+
+Trial 19/20: injected GPS error N=+0.00 m, E=+0.00 m
+  landed 0.04 m from the marker in 17.1 s
+
+Trial 20/20: injected GPS error N=+0.00 m, E=+0.00 m
+  landed 0.01 m from the marker in 17.2 s
+
+Done. Results saved to results_exp4_w0_pi_tc.csv
+== wind 5 m/s  20:17:19
+native wind set: 5.0 m/s from 270 deg (east +5.00 m/s, north +0.00 m/s)
+== wind 5 m/s, pi_tc (20 trials)  20:17:24  memory available: 5875 MB
+/home/lime/landing/trials.py:21: FutureWarning: The 'mavsdk' package has been renamed to 'mavsdk-grpc'. This is the last release of the gRPC wrapper under the 'mavsdk' name: that name now refers to the native MAVSDK binding, which has a different API.
+  To carry on with this API, install 'mavsdk-grpc' and use 'import mavsdk_grpc as mavsdk'. The code is identical, development continues there (including releases for MAVSDK v4), and it installs under a separate import name so it cannot collide with the native binding.
+  To freeze instead, pin 'mavsdk<4' (no further updates).
+  To migrate, see https://mavsdk.mavlink.io/main/en/python/migration.html
+  from mavsdk import System
+Waiting for PX4...
+Waiting for vision_bridge.py...
+
+Trial 1/20: injected GPS error N=+0.00 m, E=+0.00 m
+  landed 0.02 m from the marker in 17.1 s
+
+Trial 2/20: injected GPS error N=+0.00 m, E=+0.00 m
+  landed 0.05 m from the marker in 16.9 s
+
+Trial 3/20: injected GPS error N=+0.00 m, E=+0.00 m
+  landed 0.03 m from the marker in 17.5 s
+
+Trial 4/20: injected GPS error N=+0.00 m, E=+0.00 m
+  landed 0.03 m from the marker in 17.2 s
+
+Trial 5/20: injected GPS error N=+0.00 m, E=+0.00 m
+  landed 0.02 m from the marker in 17.0 s
+
+Trial 6/20: injected GPS error N=+0.00 m, E=+0.00 m
+  landed 0.02 m from the marker in 17.3 s
+
+Trial 7/20: injected GPS error N=+0.00 m, E=+0.00 m
+  landed 0.04 m from the marker in 17.4 s
+
+Trial 8/20: injected GPS error N=+0.00 m, E=+0.00 m
+  landed 0.04 m from the marker in 17.3 s
+
+Trial 9/20: injected GPS error N=+0.00 m, E=+0.00 m
+  landed 0.05 m from the marker in 18.0 s
+
+Trial 10/20: injected GPS error N=+0.00 m, E=+0.00 m
+  landed 0.03 m from the marker in 17.4 s
+
+Trial 11/20: injected GPS error N=+0.00 m, E=+0.00 m
+  [takeoff] PX4 altitude 6.45 m lagging - Gazebo altitude 7.32 m used for the takeoff check
+  landed 0.06 m from the marker in 18.1 s
+
+Trial 12/20: injected GPS error N=+0.00 m, E=+0.00 m
+  [takeoff] PX4 altitude 6.43 m lagging - Gazebo altitude 7.31 m used for the takeoff check
+  landed 0.04 m from the marker in 17.0 s
+
+Trial 13/20: injected GPS error N=+0.00 m, E=+0.00 m
+  landed 0.02 m from the marker in 17.1 s
+
+Trial 14/20: injected GPS error N=+0.00 m, E=+0.00 m
+  landed 0.03 m from the marker in 17.0 s
+
+Trial 15/20: injected GPS error N=+0.00 m, E=+0.00 m
+  landed 0.01 m from the marker in 17.5 s
+
+Trial 16/20: injected GPS error N=+0.00 m, E=+0.00 m
+  landed 0.02 m from the marker in 17.1 s
+
+Trial 17/20: injected GPS error N=+0.00 m, E=+0.00 m
+  landed 0.03 m from the marker in 16.9 s
+
+Trial 18/20: injected GPS error N=+0.00 m, E=+0.00 m
+  landed 0.01 m from the marker in 17.0 s
+
+Trial 19/20: injected GPS error N=+0.00 m, E=+0.00 m
+  landed 0.05 m from the marker in 18.0 s
+
+Trial 20/20: injected GPS error N=+0.00 m, E=+0.00 m
+  landed 0.03 m from the marker in 17.8 s
+
+Done. Results saved to results_exp4_w5_pi_tc.csv
+== wind 10 m/s  20:30:07
+native wind set: 10.0 m/s from 270 deg (east +10.00 m/s, north +0.00 m/s)
+== wind 10 m/s, pi_tc (20 trials)  20:30:13  memory available: 4812 MB
+/home/lime/landing/trials.py:21: FutureWarning: The 'mavsdk' package has been renamed to 'mavsdk-grpc'. This is the last release of the gRPC wrapper under the 'mavsdk' name: that name now refers to the native MAVSDK binding, which has a different API.
+  To carry on with this API, install 'mavsdk-grpc' and use 'import mavsdk_grpc as mavsdk'. The code is identical, development continues there (including releases for MAVSDK v4), and it installs under a separate import name so it cannot collide with the native binding.
+  To freeze instead, pin 'mavsdk<4' (no further updates).
+  To migrate, see https://mavsdk.mavlink.io/main/en/python/migration.html
+  from mavsdk import System
+Waiting for PX4...
+Waiting for vision_bridge.py...
+
+Trial 1/20: injected GPS error N=+0.00 m, E=+0.00 m
+  landed 0.04 m from the marker in 16.9 s
+
+Trial 2/20: injected GPS error N=+0.00 m, E=+0.00 m
+  landed 0.01 m from the marker in 17.3 s
+
+Trial 3/20: injected GPS error N=+0.00 m, E=+0.00 m
+  landed 0.04 m from the marker in 16.5 s
+
+Trial 4/20: injected GPS error N=+0.00 m, E=+0.00 m
+  landed 0.02 m from the marker in 18.1 s
+
+Trial 5/20: injected GPS error N=+0.00 m, E=+0.00 m
+  landed 0.04 m from the marker in 18.2 s
+
+Trial 6/20: injected GPS error N=+0.00 m, E=+0.00 m
+  landed 0.01 m from the marker in 18.0 s
+
+Trial 7/20: injected GPS error N=+0.00 m, E=+0.00 m
+  landed 0.05 m from the marker in 17.4 s
+
+Trial 8/20: injected GPS error N=+0.00 m, E=+0.00 m
+  landed 0.04 m from the marker in 17.4 s
+
+Trial 9/20: injected GPS error N=+0.00 m, E=+0.00 m
+  landed 0.01 m from the marker in 17.1 s
+
+Trial 10/20: injected GPS error N=+0.00 m, E=+0.00 m
+  landed 0.05 m from the marker in 17.3 s
+
+Trial 11/20: injected GPS error N=+0.00 m, E=+0.00 m
+  landed 0.04 m from the marker in 17.0 s
+
+Trial 12/20: injected GPS error N=+0.00 m, E=+0.00 m
+  landed 0.05 m from the marker in 17.7 s
+
+Trial 13/20: injected GPS error N=+0.00 m, E=+0.00 m
+  landed 0.07 m from the marker in 17.9 s
+
+Trial 14/20: injected GPS error N=+0.00 m, E=+0.00 m
+  landed 0.02 m from the marker in 17.6 s
+
+Trial 15/20: injected GPS error N=+0.00 m, E=+0.00 m
+  [takeoff] PX4 altitude 6.46 m lagging - Gazebo altitude 7.33 m used for the takeoff check
+  landed 0.03 m from the marker in 17.1 s
+
+Trial 16/20: injected GPS error N=+0.00 m, E=+0.00 m
+  landed 0.01 m from the marker in 17.9 s
+
+Trial 17/20: injected GPS error N=+0.00 m, E=+0.00 m
+  landed 0.01 m from the marker in 18.0 s
+
+Trial 18/20: injected GPS error N=+0.00 m, E=+0.00 m
+  landed 0.03 m from the marker in 17.1 s
+
+Trial 19/20: injected GPS error N=+0.00 m, E=+0.00 m
+  landed 0.04 m from the marker in 16.8 s
+
+Trial 20/20: injected GPS error N=+0.00 m, E=+0.00 m
+  landed 0.03 m from the marker in 17.0 s
+
+Done. Results saved to results_exp4_w10_pi_tc.csv
+wind cleared (native wind 0 m/s, no force)
+== analysis
+ wind_m_s controller  trials  mean_error_m  ci95_low_m  ci95_high_m  std_error_m  median_error_m  p95_error_m  max_error_m  mean_dx_east_m  mean_dy_north_m  upwind_pct  mean_time_s  fallbacks  telem_restarts  alt_fallbacks  roll_mean_deg  pred_bias_handoff_m p_vs_P_error p_vs_P_east
+      0.0          p      20        0.0217      0.0157       0.0279       0.0143          0.0200       0.0434        0.051         -0.0076           0.0034        70.0      17.1855          0               0              0         0.0510               0.0007                         
+      0.0         pi      20        0.0258      0.0205       0.0313       0.0125          0.0250       0.0427        0.055          0.0034          -0.0021        30.0      17.2700          0               0              1         0.0495               0.0007       0.2973     0.04971
+      0.0       p_tc      20        0.0183      0.0143       0.0225       0.0098          0.0185       0.0332        0.038          0.0021           0.0015        55.0      17.3480          0               0              0         0.0515               0.0007       0.5514      0.1071
+      0.0      pi_tc      20        0.0287      0.0232       0.0345       0.0132          0.0290       0.0483        0.054          0.0002          -0.0010        55.0      17.2985          0               0              1        -0.0045               0.0001       0.1197      0.3505
+      5.0          p      20        0.0648      0.0592       0.0704       0.0131          0.0665       0.0842        0.088         -0.0606          -0.0002       100.0      18.0725          0               0              0        -3.4405               0.0481                         
+      5.0         pi      20        0.0310      0.0254       0.0369       0.0134          0.0280       0.0490        0.067          0.0084          -0.0042        30.0      18.0475          0               0              2        -3.4060               0.0476    4.788e-07   6.748e-08
+      5.0       p_tc      20        0.0416      0.0341       0.0488       0.0173          0.0390       0.0653        0.071          0.0377           0.0008         5.0      17.4635          0               0              0        -3.5090               0.0491    0.0001017   6.786e-08
+      5.0      pi_tc      20        0.0316      0.0253       0.0381       0.0150          0.0305       0.0544        0.061         -0.0027          -0.0100        50.0      17.3340          0               0              2        -3.4700               0.0485    8.967e-07   7.286e-08
+     10.0          p      20        0.1200      0.1130       0.1272       0.0167          0.1200       0.1422        0.146         -0.1187          -0.0058       100.0      19.1280          0               0              2        -6.9290               0.0972                         
+     10.0         pi      20        0.0273      0.0198       0.0350       0.0176          0.0270       0.0592        0.063          0.0057          -0.0128        30.0      20.0920          0               0              0        -6.9155               0.0970    6.757e-08   6.748e-08
+     10.0       p_tc      20        0.0572      0.0514       0.0635       0.0144          0.0550       0.0794        0.086          0.0542          -0.0017         0.0      17.3900          0               0              3        -6.9160               0.0970    6.738e-08     6.7e-08
+     10.0      pi_tc      20        0.0327      0.0257       0.0399       0.0168          0.0335       0.0538        0.068         -0.0172          -0.0031        70.0      17.4185          0               0              1        -6.8635               0.0963    6.729e-08   6.729e-08
+
+Saved /mnt/c/Users/Lime/Desktop/landing_results/exp4_wind_controller/summary.csv and /mnt/c/Users/Lime/Desktop/landing_results/exp4_wind_controller/exp4_wind_controller.png
+== done: /mnt/c/Users/Lime/Desktop/landing_results/exp4_wind_controller
+wind cleared (native wind 0 m/s, no force)

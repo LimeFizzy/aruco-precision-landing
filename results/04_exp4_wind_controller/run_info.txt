@@ -1,0 +1,20 @@
+
+== run started 2026-10-24 16:23:57
+winds: 0 5 10 m/s from 270 deg (native Gazebo wind), controllers: p pi p_tc, baseline: 0, hover: 0 s
+trials per cell: 20, GPS error sigma: 0 m, seed: 42, Kp: 0.4, Ki: 0.1, marker: 0.0 0.0, controller altitude: gt
+PX4: v1.18.0-beta1-994-gfe24ec2280
+trials.py md5: 4b56946f5157825d8da3a3c77c3f7ffb
+
+== run started 2026-10-24 17:28:35
+winds: 0 5 10 m/s from 270 deg (native Gazebo wind), controllers: p pi p_tc, baseline: 0, hover: 0 s
+trials per cell: 20, GPS error sigma: 0 m, seed: 42, Kp: 0.4, Ki: 0.1, marker: 0.0 0.0, controller altitude: gt
+PX4: v1.18.0-beta1-994-gfe24ec2280
+trials.py md5: 4b56946f5157825d8da3a3c77c3f7ffb
+finished: 2026-10-24 18:23:08
+
+== run started 2026-10-26 20:04:35
+winds: 0 5 10 m/s from 270 deg (native Gazebo wind), controllers: pi_tc, baseline: 0, hover: 0 s
+trials per cell: 20, GPS error sigma: 0 m, seed: 42, Kp: 0.4, Ki: 0.1, marker: 0.0 0.0, controller altitude: gt
+PX4: v1.18.0-beta1-994-gfe24ec2280
+trials.py md5: 4b56946f5157825d8da3a3c77c3f7ffb
+finished: 2026-10-26 20:43:38
